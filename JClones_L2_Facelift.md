@@ -48,7 +48,7 @@ The original controls are all still here, with a new look:
 
 ## Download
 
-**[Download JClones_L2_Facelift.jsfx](https://github.com/heavywateraudio/JClones-Facelift/releases/download/l2-facelift-v1.0.2/JClones_L2_Facelift.jsfx)**
+**[Download JClones_L2_Facelift.jsfx](https://github.com/heavywateraudio/JClones-Facelift/releases/download/l2-facelift-v1.3/JClones_L2_Facelift.jsfx)**
 
 It's one file with everything inside.
 [View the code](https://github.com/heavywateraudio/JClones-Facelift/blob/master/jsfx/JClones_L2_Facelift.jsfx) on GitHub.
@@ -85,5 +85,5 @@ See [JClones L2](JClones_L2.md) for what each control does.
 ## Credits
 
 - DSP: [JClones](https://github.com/JClones/JSFXClones), v1.1.0, MIT License.
-- GUI: Andy Rx (heavywateraudio), v1.0.2, MIT License.
+- GUI: Andy Rx (heavywateraudio), v1.3, MIT License.
 - See [LICENSE](LICENSE) and [NOTICE](NOTICE).
